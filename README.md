@@ -10,7 +10,7 @@ Install Node.js **22.13 or newer** (Node 24 LTS recommended), open a terminal in
 npm start
 ```
 
-Open **http://127.0.0.1:3000**. No package download is needed for local SQLite mode. Keep the terminal open. Press Ctrl+C to stop.
+
 
 | Demo role | Login | Password |
 | --- | --- | --- |
